@@ -1,0 +1,6 @@
+duckdb==2.0.1
+numpy==1.26.4
+scikit-learn==1.9.1
+threadpoolctl==3.7.0
+ipykernel>=6.29,<8
+jupyterlab>=4,<5
